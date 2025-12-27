@@ -17,3 +17,6 @@
 1. Clone repository:
 ```bash
 git clone https://github.com/Dimasputra2530/HP-Bekas-Price-Estimator.git
+cd HP-Bekas-Price-Estimator
+streamlit run app.py
+
